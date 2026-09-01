@@ -1,0 +1,12 @@
+streamlit
+pymupdf
+python-docx
+spacy
+scikit-learn
+sentence-transformers
+transformers
+torch
+pandas
+numpy
+# optional
+google-generativeai  # for Gemini API
